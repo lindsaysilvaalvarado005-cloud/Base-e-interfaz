@@ -1,0 +1,33 @@
+.panel-principal {
+    -fx-background-color: #255957, transparent;
+    -fx-background-image: url("../img/patron_transparente.png");
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
+}
+
+.button{
+    -fx-background-color:#FF1654;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px 16px;
+    -fx-cursor: hand;
+}
+
+.text-field {
+    -fx-background-color: #EEEBD3;
+    -fx-border-color: #EEEBD3;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 6px 10px;
+    -fx-font-size: 13px;
+}
+
+.label{
+    -fx-text-fill:  #F3FFBD;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+}
+

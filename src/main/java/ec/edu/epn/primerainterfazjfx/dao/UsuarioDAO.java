@@ -1,5 +1,6 @@
 package ec.edu.epn.primerainterfazjfx.dao;
 
+import ec.edu.epn.primerainterfazjfx.excepciones.CredencialesInvalidasException;
 import ec.edu.epn.primerainterfazjfx.modelo.Usuario;
 import ec.edu.epn.primerainterfazjfx.utils.Conexion;
 import java.sql.Connection;
@@ -9,7 +10,7 @@ import java.sql.SQLException;
 
 public class UsuarioDAO {
 
-    public Usuario login(String usuario, String clave) throws SQLException {
+    public Usuario login(String usuario, String clave) throws SQLException, CredencialesInvalidasException {
         String sql = "SELECT * FROM usuarios WHERE usuario=? AND clave=?";
         Connection con = Conexion.conectar();
         try {
@@ -17,10 +18,13 @@ public class UsuarioDAO {
             ps.setString(1, usuario);
             ps.setString(2, clave);
             ResultSet rs = ps.executeQuery();
+
             if (rs.next()) {
-                return new Usuario(rs.getInt("id"), rs.getString("usuario"), rs.getString("clave"), rs.getString("nombre"));
+                return new Usuario(rs.getInt("id"), rs.getString("usuario"),
+                        rs.getString("clave"), rs.getString("nombre"));
             }
-            return null;
+            //return null;
+            throw new CredencialesInvalidasException("Usuario o contraseña incorrectos");
         } finally {
             con.close();
         }

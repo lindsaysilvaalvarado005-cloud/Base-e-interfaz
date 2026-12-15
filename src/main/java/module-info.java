@@ -7,6 +7,8 @@ module ec.edu.epn.primerainterfazjfx {
 
     opens ec.edu.epn.primerainterfazjfx to javafx.fxml;
     opens ec.edu.epn.primerainterfazjfx.controlador to javafx.fxml;
+    opens ec.edu.epn.primerainterfazjfx.modelo to javafx.base;
     exports ec.edu.epn.primerainterfazjfx;
+
 }
 

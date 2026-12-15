@@ -7,15 +7,15 @@
 <?import javafx.scene.control.TextField?>
 <?import javafx.scene.layout.VBox?>
 
-<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="250.0" prefWidth="300.0" spacing="10.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ec.edu.epn.primerainterfazjfx.controlador.LoginController">
+<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="250.0" prefWidth="300.0" spacing="10.0" styleClass="panel-principal" stylesheets="@css/styles.css" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ec.edu.epn.primerainterfazjfx.controlador.LoginController">
    <padding>
       <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
    </padding>
    <children>
-      <Label alignment="CENTER" contentDisplay="CENTER" text="Iniciar Sesion" textAlignment="CENTER" />
-      <TextField fx:id="txtUsuario" promptText="Usuario" />
-      <PasswordField fx:id="txtClave" />
+      <Label alignment="CENTER" contentDisplay="CENTER" text="Iniciar Sesión" textAlignment="CENTER" />
+      <TextField fx:id="txtUsuario" promptText="Ingrese el usuario" styleClass="text-field" />
+      <PasswordField fx:id="txtClave" promptText="Ingrese la contraseña" styleClass="text-field" />
       <Button fx:id="btnIngresar" mnemonicParsing="false" onAction="#onIngresarClick" text="Ingresar" />
-      <Label fx:id="IbMensaje" alignment="CENTER" />
+      <Label fx:id="IbMensaje" alignment="CENTER" styleClass="label2" />
    </children>
 </VBox>

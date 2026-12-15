@@ -12,6 +12,10 @@ public class HelloApplication extends Application {
     public void start(Stage stage) throws IOException {
         FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/login-view.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 300, 250);
+
+        // Se agrega la hoja de estilos:
+        scene.getStylesheets().add(HelloApplication.class.getResource("/css/styles.css").toExternalForm());
+
         stage.setTitle("Login");
         stage.setScene(scene);
         stage.show();
